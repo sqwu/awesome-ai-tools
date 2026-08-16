@@ -137,6 +137,10 @@
 - **简介**：将文本转换为带有 AI 配音的视频
 - **链接**：[Fliki](https://fliki.ai/)
 
+### videos.social
+- **简介**：把博客、PDF 和提示词转成可编辑的无脸视频（脚本、分镜、配音），而不是一次生成锁定
+- **链接**：[videos.social](https://videos.social/?utm_source=sqwu-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)
+
 ### Sora
 - **简介**：OpenAI 的文本到视频生成模型，能创建逼真的视频场景
 - **链接**：[Sora](https://openai.com/sora)
