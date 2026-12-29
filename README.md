@@ -184,6 +184,7 @@
 ## AI内容创作
 
 *AI辅助内容创作和编辑工具*
+- [LobbyClip](https://www.lobbyclip.com/) - 将两张照片制作成 Hotel Lobby 风格双人 AI 短片，适合朋友、情侣和宠物；按次付费，符合条件的 Google 账号有一次受限试用。
 
 ### Jasper
 - **简介**：AI内容创作平台，适用于营销和商业内容
